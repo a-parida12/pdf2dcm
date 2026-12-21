@@ -1,6 +1,37 @@
 # CHANGELOG
 
 
+## v0.7.3 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Bump pillow
+  ([`d3dbd8b`](https://github.com/a-parida12/pdf2dcm/commit/d3dbd8b48a42bd6b1b6b2ff8fb11a0e4935f73f0))
+
+bump pillow to 13.0.0 on Python 3.11+ for security fixes
+
+### Build System
+
+- **deps-dev**: Bump virtualenv from 21.3.3 to 21.14.13
+  ([#89](https://github.com/a-parida12/pdf2dcm/pull/89),
+  [`70cd710`](https://github.com/a-parida12/pdf2dcm/commit/70cd710ce715ea6ca45bde7c64d595e3073fbcfa))
+
+Bumps [virtualenv](https://github.com/pypa/virtualenv) from 21.3.3 to 21.14.13. - [Release
+  notes](https://github.com/pypa/virtualenv/releases) -
+  [Changelog](https://github.com/pypa/virtualenv/blob/main/docs/changelog.rst) -
+  [Commits](https://github.com/pypa/virtualenv/compare/21.3.3...21.14.13)
+
+--- updated-dependencies: - dependency-name: virtualenv dependency-version: 21.14.13
+
+dependency-type: indirect
+
+...
+
+Signed-off-by: dependabot[bot] <support@github.com>
+
+Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>
+
+
 ## v0.7.2 (2026-08-12)
 
 ### Bug Fixes
