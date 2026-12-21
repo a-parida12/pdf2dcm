@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v0.8.0 (2026-12-21)
+
+### Features
+
+- Require Python 3.11+ and update CI workflows
+  ([`512bf40`](https://github.com/a-parida12/pdf2dcm/commit/512bf4067afb90ef1f981db694aa577fc8b0597d))
+
+
 ## v0.7.3 (2026-12-21)
 
 ### Bug Fixes
