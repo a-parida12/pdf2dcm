@@ -32,6 +32,10 @@ class BaseConverter(ABC):
     ) -> FileDataset:
         template_dcm = pydicom.dcmread(template_dcm_path)
 
+        # the copied text must be stored with a character set that can encode it
+        if "SpecificCharacterSet" in template_dcm:
+            pdf_dcm.SpecificCharacterSet = template_dcm.SpecificCharacterSet
+
         for field in self.repersonalisation_fields:
             tag = tag_for_keyword(field)
             if tag is None:
